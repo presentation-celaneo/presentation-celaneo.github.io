@@ -2,4 +2,4 @@
 
 Présentation de la gamme Celaneo (page web autonome).
 
-Ouvrir : https://sparise-gif.github.io/celaneo-presentation/
+Ouvrir : https://sparise-gif.github.io/presentation-celaneo/
